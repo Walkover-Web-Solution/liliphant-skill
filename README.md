@@ -46,4 +46,9 @@ tool: "Read liliphant-conversations/SKILL.md and follow it."
 | `schema/conversation.schema.json` | The format as JSON Schema. |
 | `examples/` | Real-looking inputs and the exact body to send. |
 
-API reference: the Conversations and API Keys sections of Liliphant's API docs.
+## API
+
+Writing the integration by hand instead? **[API.md](API.md)** is the whole API on one page:
+keys, sending conversations, replies, the 30-day import, and reading results and charts back.
+Every field in detail: the [Liliphant API docs](https://app.docstar.io/p/getting-started?collectionId=aD50r9xq3Sz7)
+(sections API Keys and Conversations).

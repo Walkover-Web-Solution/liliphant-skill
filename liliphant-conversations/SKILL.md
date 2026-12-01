@@ -9,6 +9,8 @@ You are writing a small converter inside THIS codebase. It turns this product's 
 into the one format Liliphant accepts, sends each one, and (if asked) reads results back.
 Liliphant does everything after that: reading voice notes and files, the AI reading, the screens.
 
+The whole API on one page, for reference: https://github.com/Walkover-Web-Solution/liliphant-skill/blob/main/API.md
+
 Liliphant is strict on purpose. It refuses any field it does not know and names the exact field
 that is wrong. Your converter takes only what Liliphant needs from this product's data and
 drops everything else. Never pass this product's objects through as they are.
@@ -41,7 +43,7 @@ Ask these too, unless the code already answered them:
 3. Where do customer emails come from? A chat visitor often has none; that is allowed (step 3).
 4. Can the code make a link to each file or voice note that works for 24 hours?
 5. Should Liliphant's results be shown in this product too? Which: the conversation's summary
-   and items, its transcript, or the Home charts?
+   and open items, its transcript, Home's sections, the company's charts, or topics?
 6. Should the last 30 days of past conversations be imported once? (Step 6.)
 
 Wait for the answers. Do not guess the two must-ask ones.
@@ -167,9 +169,10 @@ must send only conversations whose last message is within 30 days, only closed o
 
 ## 7. Show results (only if asked)
 
-Use the **Read** key, from this product's server. Endpoints and what they return:
-[references/read-results.md](references/read-results.md). A Read key sees the whole company, so
-show results only to people who should see them.
+Use the **Read** key, from this product's server. Endpoints and what they return, including
+the company's charts and topics and how to show them: [references/read-results.md](references/read-results.md).
+A Read key sees the whole company, so show results only to people who should see them. Keys
+cannot ask questions in plain words (Ask), create charts, or change anything in Liliphant.
 
 ## 8. Before you finish
 
